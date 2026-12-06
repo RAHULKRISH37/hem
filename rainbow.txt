@@ -6,3 +6,5 @@ grey
 black commit
 rainbow
 
+pink_commit
+
